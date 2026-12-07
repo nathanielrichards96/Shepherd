@@ -29,7 +29,10 @@ config/user.json
 config/personal-notes.json
 build_orders/personal-*.md
 assets/
-Shepherd-Content/
+Shepherd-Content/*
+!Shepherd-Content/media/
+Shepherd-Content/media/*
+!Shepherd-Content/media/README.txt
 data/openings.json
 tools/personal-markers.txt
 intro.wav
@@ -38,6 +41,13 @@ intro.mp4
 portrait.png
 portrait.jpg
 """
+
+
+MEDIA_README = '''Put your OWN intro sound and picture here to ship them with Shepherd:
+  intro.wav  (or intro.mp3 / intro.mp4)   played when Shepherd opens
+  portrait.png (or portrait.jpg)          shown on the splash and welcome box
+Use exactly these names, in lower case. Files placed here are not committed to GitHub.
+'''
 
 
 def stage():
@@ -59,6 +69,8 @@ def stage():
     (REPO / 'config/default.json').write_text(json.dumps(dict(SHIPPED_CONFIG, speak_my_notes=False), indent=2), encoding='utf-8')
     (REPO / '.gitignore').write_text(GITIGNORE, encoding='utf-8')
     shutil.copy2(ROOT / 'tools/github-README.md', REPO / 'README.md')
+    (REPO / 'Shepherd-Content/media').mkdir(parents=True)
+    (REPO / 'Shepherd-Content/media/README.txt').write_text(MEDIA_README, encoding='utf-8')
     leaks = []
     for path in REPO.rglob('*'):
         if path.is_file() and '.git' not in path.relative_to(REPO).parts:

@@ -10,7 +10,10 @@ config/user.json
 config/personal-notes.json
 build_orders/personal-*.md
 assets/
-Shepherd-Content/
+Shepherd-Content/*
+!Shepherd-Content/media/
+Shepherd-Content/media/*
+!Shepherd-Content/media/README.txt
 data/openings.json
 tools/personal-markers.txt
 intro.wav
