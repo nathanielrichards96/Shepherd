@@ -103,7 +103,7 @@ def package(with_notes=False):
                     '--hidden-import', 'win32com.client', '--hidden-import', 'pythoncom',
                     str(STAGE / 'src/main.py')], cwd=STAGE, check=True)
     target = DIST / NAME
-    if not CONTENT.is_dir():
+    if not (CONTENT / 'config/default.json').is_file():   # A fresh clone has only media\.
         init_content(with_notes)
     # Everything the player gets besides the program comes from Shepherd-Content/, edited by hand.
     shutil.copytree(CONTENT, target, dirs_exist_ok=True, ignore=shutil.ignore_patterns('HOW-TO.txt', '*.tmp', 'desktop.ini'))    (target / 'assets').mkdir(exist_ok=True)
