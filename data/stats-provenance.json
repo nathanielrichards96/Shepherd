@@ -1,0 +1,1491 @@
+{
+  "manifest": {
+    "v": 3,
+    "stamp": "2026-09-15T14:55",
+    "games": 138592,
+    "bytes": 13658706,
+    "draw": {
+      "seed": 1,
+      "per": 2000
+    },
+    "cols": [
+      "map",
+      "opening",
+      "posture"
+    ],
+    "shards": [
+      {
+        "f": "library-data.0.json.gz",
+        "bytes": 251300,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.0.json.gz",
+            "bytes": 1078055
+          },
+          "map": {
+            "f": "library-map.0.json.gz",
+            "bytes": 386049
+          },
+          "posture": {
+            "f": "library-posture.0.json.gz",
+            "bytes": 295385
+          }
+        }
+      },
+      {
+        "f": "library-data.1.json.gz",
+        "bytes": 197633,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.1.json.gz",
+            "bytes": 1093398
+          },
+          "map": {
+            "f": "library-map.1.json.gz",
+            "bytes": 393528
+          },
+          "posture": {
+            "f": "library-posture.1.json.gz",
+            "bytes": 294330
+          }
+        }
+      },
+      {
+        "f": "library-data.2.json.gz",
+        "bytes": 195144,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.2.json.gz",
+            "bytes": 1070098
+          },
+          "map": {
+            "f": "library-map.2.json.gz",
+            "bytes": 376426
+          },
+          "posture": {
+            "f": "library-posture.2.json.gz",
+            "bytes": 293829
+          }
+        }
+      },
+      {
+        "f": "library-data.3.json.gz",
+        "bytes": 197055,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.3.json.gz",
+            "bytes": 1081464
+          },
+          "map": {
+            "f": "library-map.3.json.gz",
+            "bytes": 382317
+          },
+          "posture": {
+            "f": "library-posture.3.json.gz",
+            "bytes": 294772
+          }
+        }
+      },
+      {
+        "f": "library-data.4.json.gz",
+        "bytes": 194936,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.4.json.gz",
+            "bytes": 1069204
+          },
+          "map": {
+            "f": "library-map.4.json.gz",
+            "bytes": 375933
+          },
+          "posture": {
+            "f": "library-posture.4.json.gz",
+            "bytes": 295493
+          }
+        }
+      },
+      {
+        "f": "library-data.5.json.gz",
+        "bytes": 196592,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.5.json.gz",
+            "bytes": 1082585
+          },
+          "map": {
+            "f": "library-map.5.json.gz",
+            "bytes": 386625
+          },
+          "posture": {
+            "f": "library-posture.5.json.gz",
+            "bytes": 295548
+          }
+        }
+      },
+      {
+        "f": "library-data.6.json.gz",
+        "bytes": 197559,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.6.json.gz",
+            "bytes": 1092793
+          },
+          "map": {
+            "f": "library-map.6.json.gz",
+            "bytes": 390954
+          },
+          "posture": {
+            "f": "library-posture.6.json.gz",
+            "bytes": 295793
+          }
+        }
+      },
+      {
+        "f": "library-data.7.json.gz",
+        "bytes": 195979,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.7.json.gz",
+            "bytes": 1081649
+          },
+          "map": {
+            "f": "library-map.7.json.gz",
+            "bytes": 378537
+          },
+          "posture": {
+            "f": "library-posture.7.json.gz",
+            "bytes": 295413
+          }
+        }
+      },
+      {
+        "f": "library-data.8.json.gz",
+        "bytes": 195569,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.8.json.gz",
+            "bytes": 1078583
+          },
+          "map": {
+            "f": "library-map.8.json.gz",
+            "bytes": 378933
+          },
+          "posture": {
+            "f": "library-posture.8.json.gz",
+            "bytes": 294688
+          }
+        }
+      },
+      {
+        "f": "library-data.9.json.gz",
+        "bytes": 196662,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.9.json.gz",
+            "bytes": 1087101
+          },
+          "map": {
+            "f": "library-map.9.json.gz",
+            "bytes": 386183
+          },
+          "posture": {
+            "f": "library-posture.9.json.gz",
+            "bytes": 295766
+          }
+        }
+      },
+      {
+        "f": "library-data.10.json.gz",
+        "bytes": 198675,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.10.json.gz",
+            "bytes": 1094173
+          },
+          "map": {
+            "f": "library-map.10.json.gz",
+            "bytes": 401974
+          },
+          "posture": {
+            "f": "library-posture.10.json.gz",
+            "bytes": 295184
+          }
+        }
+      },
+      {
+        "f": "library-data.11.json.gz",
+        "bytes": 197283,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.11.json.gz",
+            "bytes": 1085033
+          },
+          "map": {
+            "f": "library-map.11.json.gz",
+            "bytes": 389228
+          },
+          "posture": {
+            "f": "library-posture.11.json.gz",
+            "bytes": 294999
+          }
+        }
+      },
+      {
+        "f": "library-data.12.json.gz",
+        "bytes": 196380,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.12.json.gz",
+            "bytes": 1078617
+          },
+          "map": {
+            "f": "library-map.12.json.gz",
+            "bytes": 382749
+          },
+          "posture": {
+            "f": "library-posture.12.json.gz",
+            "bytes": 296069
+          }
+        }
+      },
+      {
+        "f": "library-data.13.json.gz",
+        "bytes": 194997,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.13.json.gz",
+            "bytes": 1078008
+          },
+          "map": {
+            "f": "library-map.13.json.gz",
+            "bytes": 372545
+          },
+          "posture": {
+            "f": "library-posture.13.json.gz",
+            "bytes": 295164
+          }
+        }
+      },
+      {
+        "f": "library-data.14.json.gz",
+        "bytes": 194025,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.14.json.gz",
+            "bytes": 1071692
+          },
+          "map": {
+            "f": "library-map.14.json.gz",
+            "bytes": 367799
+          },
+          "posture": {
+            "f": "library-posture.14.json.gz",
+            "bytes": 295394
+          }
+        }
+      },
+      {
+        "f": "library-data.15.json.gz",
+        "bytes": 198348,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.15.json.gz",
+            "bytes": 1088691
+          },
+          "map": {
+            "f": "library-map.15.json.gz",
+            "bytes": 392210
+          },
+          "posture": {
+            "f": "library-posture.15.json.gz",
+            "bytes": 296185
+          }
+        }
+      },
+      {
+        "f": "library-data.16.json.gz",
+        "bytes": 196292,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.16.json.gz",
+            "bytes": 1074021
+          },
+          "map": {
+            "f": "library-map.16.json.gz",
+            "bytes": 378133
+          },
+          "posture": {
+            "f": "library-posture.16.json.gz",
+            "bytes": 294494
+          }
+        }
+      },
+      {
+        "f": "library-data.17.json.gz",
+        "bytes": 195782,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.17.json.gz",
+            "bytes": 1075505
+          },
+          "map": {
+            "f": "library-map.17.json.gz",
+            "bytes": 379980
+          },
+          "posture": {
+            "f": "library-posture.17.json.gz",
+            "bytes": 295540
+          }
+        }
+      },
+      {
+        "f": "library-data.18.json.gz",
+        "bytes": 196053,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.18.json.gz",
+            "bytes": 1080396
+          },
+          "map": {
+            "f": "library-map.18.json.gz",
+            "bytes": 380792
+          },
+          "posture": {
+            "f": "library-posture.18.json.gz",
+            "bytes": 295001
+          }
+        }
+      },
+      {
+        "f": "library-data.19.json.gz",
+        "bytes": 197264,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.19.json.gz",
+            "bytes": 1089164
+          },
+          "map": {
+            "f": "library-map.19.json.gz",
+            "bytes": 390196
+          },
+          "posture": {
+            "f": "library-posture.19.json.gz",
+            "bytes": 294967
+          }
+        }
+      },
+      {
+        "f": "library-data.20.json.gz",
+        "bytes": 194117,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.20.json.gz",
+            "bytes": 1072483
+          },
+          "map": {
+            "f": "library-map.20.json.gz",
+            "bytes": 373284
+          },
+          "posture": {
+            "f": "library-posture.20.json.gz",
+            "bytes": 295089
+          }
+        }
+      },
+      {
+        "f": "library-data.21.json.gz",
+        "bytes": 194703,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.21.json.gz",
+            "bytes": 1070589
+          },
+          "map": {
+            "f": "library-map.21.json.gz",
+            "bytes": 368869
+          },
+          "posture": {
+            "f": "library-posture.21.json.gz",
+            "bytes": 294243
+          }
+        }
+      },
+      {
+        "f": "library-data.22.json.gz",
+        "bytes": 196501,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.22.json.gz",
+            "bytes": 1076304
+          },
+          "map": {
+            "f": "library-map.22.json.gz",
+            "bytes": 384592
+          },
+          "posture": {
+            "f": "library-posture.22.json.gz",
+            "bytes": 295222
+          }
+        }
+      },
+      {
+        "f": "library-data.23.json.gz",
+        "bytes": 196333,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.23.json.gz",
+            "bytes": 1070916
+          },
+          "map": {
+            "f": "library-map.23.json.gz",
+            "bytes": 378284
+          },
+          "posture": {
+            "f": "library-posture.23.json.gz",
+            "bytes": 295523
+          }
+        }
+      },
+      {
+        "f": "library-data.24.json.gz",
+        "bytes": 197083,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.24.json.gz",
+            "bytes": 1091019
+          },
+          "map": {
+            "f": "library-map.24.json.gz",
+            "bytes": 392048
+          },
+          "posture": {
+            "f": "library-posture.24.json.gz",
+            "bytes": 295297
+          }
+        }
+      },
+      {
+        "f": "library-data.25.json.gz",
+        "bytes": 200492,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.25.json.gz",
+            "bytes": 1108167
+          },
+          "map": {
+            "f": "library-map.25.json.gz",
+            "bytes": 411376
+          },
+          "posture": {
+            "f": "library-posture.25.json.gz",
+            "bytes": 295138
+          }
+        }
+      },
+      {
+        "f": "library-data.26.json.gz",
+        "bytes": 195664,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.26.json.gz",
+            "bytes": 1073496
+          },
+          "map": {
+            "f": "library-map.26.json.gz",
+            "bytes": 377067
+          },
+          "posture": {
+            "f": "library-posture.26.json.gz",
+            "bytes": 295219
+          }
+        }
+      },
+      {
+        "f": "library-data.27.json.gz",
+        "bytes": 196967,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.27.json.gz",
+            "bytes": 1086989
+          },
+          "map": {
+            "f": "library-map.27.json.gz",
+            "bytes": 389308
+          },
+          "posture": {
+            "f": "library-posture.27.json.gz",
+            "bytes": 295678
+          }
+        }
+      },
+      {
+        "f": "library-data.28.json.gz",
+        "bytes": 196540,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.28.json.gz",
+            "bytes": 1069520
+          },
+          "map": {
+            "f": "library-map.28.json.gz",
+            "bytes": 381298
+          },
+          "posture": {
+            "f": "library-posture.28.json.gz",
+            "bytes": 294344
+          }
+        }
+      },
+      {
+        "f": "library-data.29.json.gz",
+        "bytes": 196649,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.29.json.gz",
+            "bytes": 1082228
+          },
+          "map": {
+            "f": "library-map.29.json.gz",
+            "bytes": 387833
+          },
+          "posture": {
+            "f": "library-posture.29.json.gz",
+            "bytes": 295112
+          }
+        }
+      },
+      {
+        "f": "library-data.30.json.gz",
+        "bytes": 197166,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.30.json.gz",
+            "bytes": 1078845
+          },
+          "map": {
+            "f": "library-map.30.json.gz",
+            "bytes": 384294
+          },
+          "posture": {
+            "f": "library-posture.30.json.gz",
+            "bytes": 294831
+          }
+        }
+      },
+      {
+        "f": "library-data.31.json.gz",
+        "bytes": 197031,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.31.json.gz",
+            "bytes": 1085440
+          },
+          "map": {
+            "f": "library-map.31.json.gz",
+            "bytes": 389987
+          },
+          "posture": {
+            "f": "library-posture.31.json.gz",
+            "bytes": 294766
+          }
+        }
+      },
+      {
+        "f": "library-data.32.json.gz",
+        "bytes": 197576,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.32.json.gz",
+            "bytes": 1082941
+          },
+          "map": {
+            "f": "library-map.32.json.gz",
+            "bytes": 391620
+          },
+          "posture": {
+            "f": "library-posture.32.json.gz",
+            "bytes": 295206
+          }
+        }
+      },
+      {
+        "f": "library-data.33.json.gz",
+        "bytes": 194174,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.33.json.gz",
+            "bytes": 1063282
+          },
+          "map": {
+            "f": "library-map.33.json.gz",
+            "bytes": 371292
+          },
+          "posture": {
+            "f": "library-posture.33.json.gz",
+            "bytes": 294494
+          }
+        }
+      },
+      {
+        "f": "library-data.34.json.gz",
+        "bytes": 193984,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.34.json.gz",
+            "bytes": 1062583
+          },
+          "map": {
+            "f": "library-map.34.json.gz",
+            "bytes": 369687
+          },
+          "posture": {
+            "f": "library-posture.34.json.gz",
+            "bytes": 294929
+          }
+        }
+      },
+      {
+        "f": "library-data.35.json.gz",
+        "bytes": 196413,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.35.json.gz",
+            "bytes": 1081182
+          },
+          "map": {
+            "f": "library-map.35.json.gz",
+            "bytes": 389270
+          },
+          "posture": {
+            "f": "library-posture.35.json.gz",
+            "bytes": 294641
+          }
+        }
+      },
+      {
+        "f": "library-data.36.json.gz",
+        "bytes": 195956,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.36.json.gz",
+            "bytes": 1073642
+          },
+          "map": {
+            "f": "library-map.36.json.gz",
+            "bytes": 382010
+          },
+          "posture": {
+            "f": "library-posture.36.json.gz",
+            "bytes": 295754
+          }
+        }
+      },
+      {
+        "f": "library-data.37.json.gz",
+        "bytes": 197125,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.37.json.gz",
+            "bytes": 1080359
+          },
+          "map": {
+            "f": "library-map.37.json.gz",
+            "bytes": 387907
+          },
+          "posture": {
+            "f": "library-posture.37.json.gz",
+            "bytes": 294400
+          }
+        }
+      },
+      {
+        "f": "library-data.38.json.gz",
+        "bytes": 197949,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.38.json.gz",
+            "bytes": 1085683
+          },
+          "map": {
+            "f": "library-map.38.json.gz",
+            "bytes": 391185
+          },
+          "posture": {
+            "f": "library-posture.38.json.gz",
+            "bytes": 294865
+          }
+        }
+      },
+      {
+        "f": "library-data.39.json.gz",
+        "bytes": 195740,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.39.json.gz",
+            "bytes": 1075674
+          },
+          "map": {
+            "f": "library-map.39.json.gz",
+            "bytes": 379531
+          },
+          "posture": {
+            "f": "library-posture.39.json.gz",
+            "bytes": 294097
+          }
+        }
+      },
+      {
+        "f": "library-data.40.json.gz",
+        "bytes": 196494,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.40.json.gz",
+            "bytes": 1065588
+          },
+          "map": {
+            "f": "library-map.40.json.gz",
+            "bytes": 383811
+          },
+          "posture": {
+            "f": "library-posture.40.json.gz",
+            "bytes": 293816
+          }
+        }
+      },
+      {
+        "f": "library-data.41.json.gz",
+        "bytes": 197677,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.41.json.gz",
+            "bytes": 1083193
+          },
+          "map": {
+            "f": "library-map.41.json.gz",
+            "bytes": 390952
+          },
+          "posture": {
+            "f": "library-posture.41.json.gz",
+            "bytes": 294328
+          }
+        }
+      },
+      {
+        "f": "library-data.42.json.gz",
+        "bytes": 196255,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.42.json.gz",
+            "bytes": 1084236
+          },
+          "map": {
+            "f": "library-map.42.json.gz",
+            "bytes": 392706
+          },
+          "posture": {
+            "f": "library-posture.42.json.gz",
+            "bytes": 295095
+          }
+        }
+      },
+      {
+        "f": "library-data.43.json.gz",
+        "bytes": 196258,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.43.json.gz",
+            "bytes": 1078605
+          },
+          "map": {
+            "f": "library-map.43.json.gz",
+            "bytes": 385296
+          },
+          "posture": {
+            "f": "library-posture.43.json.gz",
+            "bytes": 294565
+          }
+        }
+      },
+      {
+        "f": "library-data.44.json.gz",
+        "bytes": 197627,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.44.json.gz",
+            "bytes": 1078227
+          },
+          "map": {
+            "f": "library-map.44.json.gz",
+            "bytes": 389972
+          },
+          "posture": {
+            "f": "library-posture.44.json.gz",
+            "bytes": 295629
+          }
+        }
+      },
+      {
+        "f": "library-data.45.json.gz",
+        "bytes": 195872,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.45.json.gz",
+            "bytes": 1072647
+          },
+          "map": {
+            "f": "library-map.45.json.gz",
+            "bytes": 381050
+          },
+          "posture": {
+            "f": "library-posture.45.json.gz",
+            "bytes": 294798
+          }
+        }
+      },
+      {
+        "f": "library-data.46.json.gz",
+        "bytes": 194983,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.46.json.gz",
+            "bytes": 1070279
+          },
+          "map": {
+            "f": "library-map.46.json.gz",
+            "bytes": 382257
+          },
+          "posture": {
+            "f": "library-posture.46.json.gz",
+            "bytes": 294528
+          }
+        }
+      },
+      {
+        "f": "library-data.47.json.gz",
+        "bytes": 196548,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.47.json.gz",
+            "bytes": 1077522
+          },
+          "map": {
+            "f": "library-map.47.json.gz",
+            "bytes": 384326
+          },
+          "posture": {
+            "f": "library-posture.47.json.gz",
+            "bytes": 294799
+          }
+        }
+      },
+      {
+        "f": "library-data.48.json.gz",
+        "bytes": 194670,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.48.json.gz",
+            "bytes": 1069982
+          },
+          "map": {
+            "f": "library-map.48.json.gz",
+            "bytes": 376902
+          },
+          "posture": {
+            "f": "library-posture.48.json.gz",
+            "bytes": 294992
+          }
+        }
+      },
+      {
+        "f": "library-data.49.json.gz",
+        "bytes": 193875,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.49.json.gz",
+            "bytes": 1060462
+          },
+          "map": {
+            "f": "library-map.49.json.gz",
+            "bytes": 362553
+          },
+          "posture": {
+            "f": "library-posture.49.json.gz",
+            "bytes": 295412
+          }
+        }
+      },
+      {
+        "f": "library-data.50.json.gz",
+        "bytes": 196252,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.50.json.gz",
+            "bytes": 1086917
+          },
+          "map": {
+            "f": "library-map.50.json.gz",
+            "bytes": 385704
+          },
+          "posture": {
+            "f": "library-posture.50.json.gz",
+            "bytes": 295857
+          }
+        }
+      },
+      {
+        "f": "library-data.51.json.gz",
+        "bytes": 194599,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.51.json.gz",
+            "bytes": 1074815
+          },
+          "map": {
+            "f": "library-map.51.json.gz",
+            "bytes": 373307
+          },
+          "posture": {
+            "f": "library-posture.51.json.gz",
+            "bytes": 295246
+          }
+        }
+      },
+      {
+        "f": "library-data.52.json.gz",
+        "bytes": 196717,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.52.json.gz",
+            "bytes": 1071981
+          },
+          "map": {
+            "f": "library-map.52.json.gz",
+            "bytes": 378274
+          },
+          "posture": {
+            "f": "library-posture.52.json.gz",
+            "bytes": 294761
+          }
+        }
+      },
+      {
+        "f": "library-data.53.json.gz",
+        "bytes": 195899,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.53.json.gz",
+            "bytes": 1077456
+          },
+          "map": {
+            "f": "library-map.53.json.gz",
+            "bytes": 385297
+          },
+          "posture": {
+            "f": "library-posture.53.json.gz",
+            "bytes": 295329
+          }
+        }
+      },
+      {
+        "f": "library-data.54.json.gz",
+        "bytes": 196662,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.54.json.gz",
+            "bytes": 1086953
+          },
+          "map": {
+            "f": "library-map.54.json.gz",
+            "bytes": 383726
+          },
+          "posture": {
+            "f": "library-posture.54.json.gz",
+            "bytes": 296162
+          }
+        }
+      },
+      {
+        "f": "library-data.55.json.gz",
+        "bytes": 196733,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.55.json.gz",
+            "bytes": 1075347
+          },
+          "map": {
+            "f": "library-map.55.json.gz",
+            "bytes": 385418
+          },
+          "posture": {
+            "f": "library-posture.55.json.gz",
+            "bytes": 295375
+          }
+        }
+      },
+      {
+        "f": "library-data.56.json.gz",
+        "bytes": 194246,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.56.json.gz",
+            "bytes": 1065352
+          },
+          "map": {
+            "f": "library-map.56.json.gz",
+            "bytes": 368862
+          },
+          "posture": {
+            "f": "library-posture.56.json.gz",
+            "bytes": 294655
+          }
+        }
+      },
+      {
+        "f": "library-data.57.json.gz",
+        "bytes": 196654,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.57.json.gz",
+            "bytes": 1082330
+          },
+          "map": {
+            "f": "library-map.57.json.gz",
+            "bytes": 390277
+          },
+          "posture": {
+            "f": "library-posture.57.json.gz",
+            "bytes": 295604
+          }
+        }
+      },
+      {
+        "f": "library-data.58.json.gz",
+        "bytes": 195734,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.58.json.gz",
+            "bytes": 1080705
+          },
+          "map": {
+            "f": "library-map.58.json.gz",
+            "bytes": 379817
+          },
+          "posture": {
+            "f": "library-posture.58.json.gz",
+            "bytes": 294935
+          }
+        }
+      },
+      {
+        "f": "library-data.59.json.gz",
+        "bytes": 196811,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.59.json.gz",
+            "bytes": 1076054
+          },
+          "map": {
+            "f": "library-map.59.json.gz",
+            "bytes": 375299
+          },
+          "posture": {
+            "f": "library-posture.59.json.gz",
+            "bytes": 295640
+          }
+        }
+      },
+      {
+        "f": "library-data.60.json.gz",
+        "bytes": 197314,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.60.json.gz",
+            "bytes": 1082343
+          },
+          "map": {
+            "f": "library-map.60.json.gz",
+            "bytes": 383120
+          },
+          "posture": {
+            "f": "library-posture.60.json.gz",
+            "bytes": 294207
+          }
+        }
+      },
+      {
+        "f": "library-data.61.json.gz",
+        "bytes": 196329,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.61.json.gz",
+            "bytes": 1077285
+          },
+          "map": {
+            "f": "library-map.61.json.gz",
+            "bytes": 383884
+          },
+          "posture": {
+            "f": "library-posture.61.json.gz",
+            "bytes": 295321
+          }
+        }
+      },
+      {
+        "f": "library-data.62.json.gz",
+        "bytes": 197774,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.62.json.gz",
+            "bytes": 1081577
+          },
+          "map": {
+            "f": "library-map.62.json.gz",
+            "bytes": 389492
+          },
+          "posture": {
+            "f": "library-posture.62.json.gz",
+            "bytes": 295394
+          }
+        }
+      },
+      {
+        "f": "library-data.63.json.gz",
+        "bytes": 194493,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.63.json.gz",
+            "bytes": 1067718
+          },
+          "map": {
+            "f": "library-map.63.json.gz",
+            "bytes": 375672
+          },
+          "posture": {
+            "f": "library-posture.63.json.gz",
+            "bytes": 294660
+          }
+        }
+      },
+      {
+        "f": "library-data.64.json.gz",
+        "bytes": 197010,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.64.json.gz",
+            "bytes": 1087972
+          },
+          "map": {
+            "f": "library-map.64.json.gz",
+            "bytes": 394275
+          },
+          "posture": {
+            "f": "library-posture.64.json.gz",
+            "bytes": 296214
+          }
+        }
+      },
+      {
+        "f": "library-data.65.json.gz",
+        "bytes": 196095,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.65.json.gz",
+            "bytes": 1077467
+          },
+          "map": {
+            "f": "library-map.65.json.gz",
+            "bytes": 382374
+          },
+          "posture": {
+            "f": "library-posture.65.json.gz",
+            "bytes": 295572
+          }
+        }
+      },
+      {
+        "f": "library-data.66.json.gz",
+        "bytes": 195188,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.66.json.gz",
+            "bytes": 1073161
+          },
+          "map": {
+            "f": "library-map.66.json.gz",
+            "bytes": 376672
+          },
+          "posture": {
+            "f": "library-posture.66.json.gz",
+            "bytes": 295009
+          }
+        }
+      },
+      {
+        "f": "library-data.67.json.gz",
+        "bytes": 195774,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.67.json.gz",
+            "bytes": 1068288
+          },
+          "map": {
+            "f": "library-map.67.json.gz",
+            "bytes": 376411
+          },
+          "posture": {
+            "f": "library-posture.67.json.gz",
+            "bytes": 295521
+          }
+        }
+      },
+      {
+        "f": "library-data.68.json.gz",
+        "bytes": 197296,
+        "games": 2000,
+        "cols": {
+          "opening": {
+            "f": "library-opening.68.json.gz",
+            "bytes": 1083163
+          },
+          "map": {
+            "f": "library-map.68.json.gz",
+            "bytes": 384821
+          },
+          "posture": {
+            "f": "library-posture.68.json.gz",
+            "bytes": 295292
+          }
+        }
+      },
+      {
+        "f": "library-data.69.json.gz",
+        "bytes": 59176,
+        "games": 592,
+        "cols": {
+          "opening": {
+            "f": "library-opening.69.json.gz",
+            "bytes": 319869
+          },
+          "map": {
+            "f": "library-map.69.json.gz",
+            "bytes": 113525
+          },
+          "posture": {
+            "f": "library-posture.69.json.gz",
+            "bytes": 87883
+          }
+        }
+      }
+    ]
+  },
+  "sha256": {
+    "library-data.0.json.gz": "172b31db5ae01cdffd9e203a8a634f04918298aa3164767875cd3a959a2e6a0d",
+    "library-data.1.json.gz": "41cafa5c83a192acfeecbbbfa9369ac4a7a97a0b814f1bfb57c0ea2259ffdd67",
+    "library-data.10.json.gz": "998b981501d17e2ad8693cb68a5479452705a381bbff15fedec9bb9ada10f4f3",
+    "library-data.11.json.gz": "cc757c269c67d263959427aa9096be43a59065374e5806ee7c6aa16d0f157f4d",
+    "library-data.12.json.gz": "b56307453e042480cbaa0bf5b425e70fd2616cb7b8fe88a19657fb0d2c6ef4cf",
+    "library-data.13.json.gz": "b5b8224f389e7464b0ee9d12b5fd14b5fd661c06134399f831671186f1a11400",
+    "library-data.14.json.gz": "4d63a6402b278137b72c53326d41e26ea0faaf0f9d08b1fbefdad4a359940805",
+    "library-data.15.json.gz": "ad57cfed931c581cb16093140f01d1b09fdb8699164480ba9c24e3239929a4de",
+    "library-data.16.json.gz": "edce51b73b5a881b8c020c429f7bd64f09bff0a7b97a5ec901cf94da86eac60d",
+    "library-data.17.json.gz": "accd8c2d95a6c966282d5bc64f799f10c91331810041ed2a8d205683d0cbe11d",
+    "library-data.18.json.gz": "4f8aac95be3069701a940b49cff567ec8c16e319629027644195e3f064871a1b",
+    "library-data.19.json.gz": "6155f88ec484a8c29f89f8de1a15576506808c6b3e6fb78963a20a5bb3f95652",
+    "library-data.2.json.gz": "626b161ee4ceceb3def8c98c340198d28fe02d9d44d1c2f6aec354cd902dd21f",
+    "library-data.20.json.gz": "79af9a41e40e96beee4c95b3741697e36bd016924643ae5ca3162fc6b5d225b9",
+    "library-data.21.json.gz": "c817debac83f0d71b0de13640d8ccaa2707d8ac995117e4ca19acbe194e26c13",
+    "library-data.22.json.gz": "70ed86cbfc68e79cfbc665f667c58cc69b04c83c1405b39933ca17ad442e2279",
+    "library-data.23.json.gz": "04363271eaa2b065866bf5bc87888411e25d3873b3cb6faee868057ee167fe74",
+    "library-data.24.json.gz": "36820253b5ed2a38f7cf502a021324d0954c02cb13833e479447fe7a6d5dbf1a",
+    "library-data.25.json.gz": "33671d8856ce125210f624479099499a3379bf2dd9c7460fd142daf04c0d0b25",
+    "library-data.26.json.gz": "950292b71601d0b6dcda49b99559b620f077cf165914a504715eb7a922078237",
+    "library-data.27.json.gz": "935dc8187a3672e09ea4f0d06a6076610c42bf39a1725aa9f35422c2b0f54cdc",
+    "library-data.28.json.gz": "c332517574e39c845e0accc465e8836e0d828e0f0667322ebe363040aa856c95",
+    "library-data.29.json.gz": "8e82c402216c473c2ba744d228f7c1df05ab1d7fb1fb303cad3ec210d78eea2e",
+    "library-data.3.json.gz": "f328ce1f5866cbf93f9f239011f17831bc7bcb97cfbb0d65f62eb020058ac49d",
+    "library-data.30.json.gz": "7d8bc5cc76adc5996a9894730b749566e9b6e3071d20252788267070d05da3f1",
+    "library-data.31.json.gz": "abae0137866d28b88e68cf9e6d2e87ea166ff6b258a4ec9ee086eb268232fde9",
+    "library-data.32.json.gz": "c28f02b558d149c3e2e7ff63ed29682fc4219aeead29388f09d8723c09295c59",
+    "library-data.33.json.gz": "43df12b1045cf22d78885942f257f4742a27bbb111a08dbcd63c052b16fb4ccf",
+    "library-data.34.json.gz": "63b5fa10e23653a69ffc88677ea7e0c6575f8cc3d81123f413e839c44fbfffe5",
+    "library-data.35.json.gz": "77e1c9a9dcb682ce6989ba778a8bc20817a92feabb1f691ded94e6c4b3c50096",
+    "library-data.36.json.gz": "bfbdc68b76f47e29bc8eb67b411e608c41813227b010553f4874da567d7a50bc",
+    "library-data.37.json.gz": "5e27d4ad4abe72d618f97361f713d888edbe99814d99a01457107ede462ae08c",
+    "library-data.38.json.gz": "b7ebc663dd7d44abda12484406db1c3be03ff63ee74979ba8ba255e996ddf4f0",
+    "library-data.39.json.gz": "70ba4159743367e84eea48df36f4916b20902a5d705350d4b6d8b487a8246e58",
+    "library-data.4.json.gz": "341d7fb50517e883ca6544eeed103373809a14ec2f70acb2cd6867b8a3c44fce",
+    "library-data.40.json.gz": "d1fbbe6e00043c152511b181ae3c16fe494d1c39671fe96f8edda617841d4c79",
+    "library-data.41.json.gz": "9e88aa572813b2194393ca6fc4fec66381c1c40331b09ad356520e4eb23c19cb",
+    "library-data.42.json.gz": "529c38029e3ac33a4b1d3fbf8fa290a67b6b4c95efc70a53cb936f6aa2592682",
+    "library-data.43.json.gz": "9c49343355b4bb66aa5f97eedf8bd68e3cd7cab0b08c71c2a7c434a36dcbeedc",
+    "library-data.44.json.gz": "1d9a622ce5fdaa46e7055877d9ef9d585dc40b3cd2aa7da88590ef188f927973",
+    "library-data.45.json.gz": "087451a6e1f8d247144df54f176524c7ad180e0aa0379410b598315b4b634292",
+    "library-data.46.json.gz": "95583f672f187b1f2cd0b8f9a8dd24eae90910ad8b06d3d57679090d0deeca1a",
+    "library-data.47.json.gz": "711a9ac7b2f1057235bc01889558a9d30decc9dc4e9d7dee64c2a934728b6be9",
+    "library-data.48.json.gz": "c48f3a40f8bb9102fb017423414db53938f476d37211270886a152586e829d65",
+    "library-data.49.json.gz": "5330ef4b932e92ac0d8d4672228cd5bedb3501f300fe4077170d46ab6ad466e6",
+    "library-data.5.json.gz": "a8f6d7392647d2a38201bc43fc7207e54d173d1c880b6f63f4fa623ed3b96894",
+    "library-data.50.json.gz": "89076e2d92f19f6c64718f1719a0d4b36bf3554d51b96dfd75df887f43f6a339",
+    "library-data.51.json.gz": "e8cc3c90a0661c02ea85a7306d10b3fbbc1d6d88e8306ebb9c47d6c96394c4d3",
+    "library-data.52.json.gz": "4f9157fa31d63fbb7d8aaa89cd415f6d3d00a339628650ff332976f18c291a6e",
+    "library-data.53.json.gz": "5f614c4ae9d2410ccf257579d4cb62cc39b1c84bc6901aa4c3796554b42baa90",
+    "library-data.54.json.gz": "029b438439f2d4410adf2839c41bb9b64b8a0a88847e2abb617abdd3d9261d73",
+    "library-data.55.json.gz": "b0c9513c9e1f0d200132d1d611a6f13402210085fcbe2de45ab0f08ea9c2dd9c",
+    "library-data.56.json.gz": "c37e55bc6366043f1120246018dd52daf9fd4c482bea8e838c33ec44b86f0f8a",
+    "library-data.57.json.gz": "cfc71197796945095c34df58f2067a2663facbb2db4423f23c25e2920101753a",
+    "library-data.58.json.gz": "de34a1047984c0b4c7ddcea6cd5773c362053d4e0810db21108e3f48a5e10345",
+    "library-data.59.json.gz": "86fcdd263b6dd71c984ff85d5daa4f91e1fbbbf594a511c98e8f5e5b96cf6d31",
+    "library-data.6.json.gz": "28169e0ee426b71d37fbf767bb94007d479a26c94065193dab368f7e9225d7c5",
+    "library-data.60.json.gz": "38c57a0092c4d68cf40943eb5c81e4071b8d82b6c3bcd6f8094f56e0763d4c26",
+    "library-data.61.json.gz": "cd96432866edc4c220f0945369c536d259d31d3227db8f2fc1e0100c2050b290",
+    "library-data.62.json.gz": "29ab31949018aa1ef6bd38aa80cd7b13a795aa19fed743a467170819d08b9e51",
+    "library-data.63.json.gz": "a5a6969fbcf21cef507030b4e03c22f0d24b581dc79bdead17d2b29ebe2fbe4e",
+    "library-data.64.json.gz": "37ff519724438527258d56dc97c9d2042a0da959458d5286c3debc8dc6e6e955",
+    "library-data.65.json.gz": "a7cf233da0d8cdb130828b9eec26ecda0d4340df810ac096c1c915042a53962e",
+    "library-data.66.json.gz": "81673cc689b686b1b9474e9c1ef3af595336cf5c0e3f0af5d6d042d98c0362a4",
+    "library-data.67.json.gz": "461219df3614714bbaf6fee1986d7bc9ba069053687ecaf58a56d89f788551c2",
+    "library-data.68.json.gz": "00cbab4fe656362b7e7cfc60b435155153f5279d7fb87aace3b5091ebe2c28dd",
+    "library-data.69.json.gz": "f27648c114fca8d0d9be515d33288be534244152ec07d29a9627f74e6b3a8059",
+    "library-data.7.json.gz": "8b7088c62654dcf181c61dc65f857b9083abd12bb92cfd32f4793f83d8b9a075",
+    "library-data.8.json.gz": "de9ff31d6ba644208cdd5527db08144ce9c33d8ae2c9244af6082ae95a7fe29c",
+    "library-data.9.json.gz": "3d2116bfc670cedb07d21f2a8edb36c7cca4d79b86a265d6f412a7222564cb92",
+    "library-opening.0.json.gz": "19dfdf0c8dce2ba4ee20537b8347510d81619f749a50fb6d7420386a470cf22a",
+    "library-opening.1.json.gz": "2cac2a45df4fd05810fd3d258bee8e32a93e71cbf5fb24f957516213e0b46cd0",
+    "library-opening.10.json.gz": "0c4bb89f397b2dcb9681aaa167d70b27395be36f2f34a18487c3e7cd2e345ab7",
+    "library-opening.11.json.gz": "81b324144568f513bd7573453fa730a06f2106b6b3ffea7fc001eea4738e9683",
+    "library-opening.12.json.gz": "38046cd86c5de2deae85dd718db9f4d222b0be09de5063f751f467c6b97d48d0",
+    "library-opening.13.json.gz": "3b1e938eea8a31fc2a2e4c7a0d47f25c00ad107ea059f85b8947fc657165452a",
+    "library-opening.14.json.gz": "50c800acb62f5c226a7dcd880f60fed60bd2053099d8f11c71e0dc4127fe647b",
+    "library-opening.15.json.gz": "e7345a1184b3410619502f1506810784edc35c44cf0315ff7bd7516950b975fc",
+    "library-opening.16.json.gz": "8f000b040fb872beb1220fbc0c171f977ef59e883ded3a51c898abdd99562328",
+    "library-opening.17.json.gz": "549e7ebd150da3036aebc171d378360853aac5c9e8ac1bf2c96caa29ba54caec",
+    "library-opening.18.json.gz": "4278f34c8840fdd06d754fc7e9a6b89f568c35636c32018c6a101a7a92982c39",
+    "library-opening.19.json.gz": "5e275eeca55ec9133e58c728205fe416fe4a2fb867df46b668502e2a2b9d41d5",
+    "library-opening.2.json.gz": "33b99d69e88af9a85e73c04b6246e56fc0c6562b02de83f22d811ae8844f579e",
+    "library-opening.20.json.gz": "7b0d8d5f3adb2b9438b3b04fb7f1ef78064e30043284f4489f419df7eb70211c",
+    "library-opening.21.json.gz": "9317d2adf5947af82e4016cb60997f4ca3bbb6a9dc59f5fac5cc1e85273ffc78",
+    "library-opening.22.json.gz": "c101e17fb7d6e2120c8cd4445925cb2de85756115e9f7974086cf39ecfe93b82",
+    "library-opening.23.json.gz": "c998d642dd557c79e10b41bf8ef35946a5d3fd3169c24f0a1224fa1ea011c7f0",
+    "library-opening.24.json.gz": "eb818b8691a365d1eaca804a7f317e4eb48e552c06eef95da8d129e957133575",
+    "library-opening.25.json.gz": "b03fa0119bf3940bf667201f8bb688c2f7f2ef0837630dc5a24156b52e74686f",
+    "library-opening.26.json.gz": "a109977786553f26a20303f537c6cac5579072f3e507657bcf7a5f9b7c24ee04",
+    "library-opening.27.json.gz": "cd7622f20d67dc1fa2311d021f711b3aa2dc8cc0fda97b0bc695a58a81fe08ed",
+    "library-opening.28.json.gz": "301f07a6e3d236c6190a4e154c74a79a168ed1b360cbb2fc0f21a2805af113b2",
+    "library-opening.29.json.gz": "5f19f050c89ec78c3c222914f1b739a0e73164f5ddc0860cdd50160dc513bd99",
+    "library-opening.3.json.gz": "b1546490d1a1ee7c14e29859fe4fe0d4f152e03e609064452a86e3811a93b6f3",
+    "library-opening.30.json.gz": "67f3058a4a866518494fc6d09f4d433277a9c2e64101965b372b0b4eed0cd694",
+    "library-opening.31.json.gz": "b48e4d0f67b6532a8e467db39736d59571248020e9a5cb7fe9aa55644de73671",
+    "library-opening.32.json.gz": "7e9a2b134475b4087c8c3c2caa76b7c314405d71bb537be3899a9ce9e9a7c9aa",
+    "library-opening.33.json.gz": "58d15bf9bbc9e52bdd70dec4a817522eb5437c693e80ba5f440884b5c44876b1",
+    "library-opening.34.json.gz": "af78e9a16e6d81395bf52bccffc0ecfe16736c465a4d5f2f76c698250210749b",
+    "library-opening.35.json.gz": "08733b6ea53a3c41fee6d466fb1e3d2d83c0687c2239d27db2d7648f8303f808",
+    "library-opening.36.json.gz": "85ebece540e6e9c1750e92d78c5cdf68b823ed06f25edb809d38bdb5a1b4f7a5",
+    "library-opening.37.json.gz": "72ebb2a950abc32e04ea341843ccc6bf7ca17f2f5f31fe093c479130b15f72a4",
+    "library-opening.38.json.gz": "378219097c836471809fccb8575a08726eb7f76548ebe71f5a899063943cb3c3",
+    "library-opening.39.json.gz": "cc4d2d047c2a8b335bf0a50a855f66bf1a0bd51daab639583bd854a1663807e3",
+    "library-opening.4.json.gz": "f8b2bd959372423a07e2f358bb09462cb93ccc119aea45cd7468d18bf5c9252a",
+    "library-opening.40.json.gz": "65d8f98c7ba13980b793cb741affeb84a1835e2cc61483a1b90e5f9b9c1e4a55",
+    "library-opening.41.json.gz": "46f2765d3b96b36caf530269577f5491a4d02507f531364eeb1201a5a8b84708",
+    "library-opening.42.json.gz": "f0a44043d42d9287c4e03c79fd4e80acc54162e584c7fbd8f42acc6a90009638",
+    "library-opening.43.json.gz": "a9485525672cade2f88242d6ee1c95492c4ee779d369e480c9f150eb1b0aed86",
+    "library-opening.44.json.gz": "fe2fd76fbf8c3cfc90ed553026ee80afd85f9262299a9f5e012a9a08093c8cb1",
+    "library-opening.45.json.gz": "cc842d15d83867f5dd8c32a805c7335c0dec789fef90e941270c8c5d45e3e80b",
+    "library-opening.46.json.gz": "4e5e789569a037bb6f12744fca9cdb72704923af33b2dc20bd9a9c7901ef882b",
+    "library-opening.47.json.gz": "9ea9105040bbda57d31605e4bb7861f1294668d951708461aa4b6c43cff7573f",
+    "library-opening.48.json.gz": "3bc7c5007b27b4858bd4cf5e8b05912df4a6755256f0dd506d2af45f5f3103ed",
+    "library-opening.49.json.gz": "4be6fe85419948ab234dfc06d1704b1b36bd8a2d34ab42486afab174fc13a37e",
+    "library-opening.5.json.gz": "a9309da3e924726803d1620ac4e69cddba57aef6a8da8d9f5e9d27a45fb008af",
+    "library-opening.50.json.gz": "ccdf8397313cab9ec8bf6749fd2eb1f86c5c288829e5f092d7e3569bd52a2b03",
+    "library-opening.51.json.gz": "8feea01c6133cfc2bb89595487a7c3847f18a7c1c215fcc2f8e0b0633a586e30",
+    "library-opening.52.json.gz": "0a3b3bcd5bc082b1f14f8e2ccd9bc43d7c13a7a8f4ca10bb7c781c62dfe64563",
+    "library-opening.53.json.gz": "c86955d61d6d282c679ae9d5a457c9373e6fa90b1593e78e11a8f41f3bb17b5c",
+    "library-opening.54.json.gz": "c614731575ba3915937f5d312c4a63531a455ac47b473109992dd79706eadc27",
+    "library-opening.55.json.gz": "0cf6e83f7da9c5558573dd7de5e01cd419b079e46ecaf4ca6993e651d4207b26",
+    "library-opening.56.json.gz": "be1cf7d1aba2c544ef304309b7ef67f45ff3e7b8d1a007da740415f61e87d939",
+    "library-opening.57.json.gz": "b82601f79b275f4b25a6996dd5e317c86ca6d46006801a1717fa2ade5d753d43",
+    "library-opening.58.json.gz": "88fc189d40ec564e8da8a081419d17aa1c42b409df4351c27c4cdc1fedc68f32",
+    "library-opening.59.json.gz": "cabdd1a7c2b2419dc2fc93932065960dab10bd2da253fdd110e21db1d55844a5",
+    "library-opening.6.json.gz": "bfc3c79b762e7fcaf69868439501e84799e2eb371b6235314bdeb50348b5fa2b",
+    "library-opening.60.json.gz": "308a25be1e5440507dfee371f1ab5d881dcc6ba82374d4e30a0dd4c965087b03",
+    "library-opening.61.json.gz": "18340fd9e2394c0f96f43a71781ccf6e05965e45b41a94aa8baefc5578088715",
+    "library-opening.62.json.gz": "7d81792eeecf216366a66529921dbc4c21dbd511b84815b5bec74607e8a69f4d",
+    "library-opening.63.json.gz": "82c20d7796b24a7336c5d4bb73f112be7170ff65d4d7646900f5517bb2efa958",
+    "library-opening.64.json.gz": "f373e6ff7fe483a09dd3a5cd720bf497eae55da1279585955e875cd3563d08d8",
+    "library-opening.65.json.gz": "4e27c6cf339b67a4ca42a88e3e03080306e36c502d152b6191dd1469c48cfca1",
+    "library-opening.66.json.gz": "a8a1d752eeb59ad224f4f377188115da5ad7575dccfb95915147157558b06748",
+    "library-opening.67.json.gz": "e2e93a6179b41501dc6e9cead29237d338cbb3b76b1599c5ac643dafbdb66186",
+    "library-opening.68.json.gz": "0d8b8dc0d389c314426aa1d74bb187db37839038b9122d6003794b60a452f02a",
+    "library-opening.69.json.gz": "2dfa5a8350aefdfd21ae7c43a1978a2be49fa06cfcc3f68fef725c152901c807",
+    "library-opening.7.json.gz": "a2024898425481fd6a2a18dee300290dd7bf9d3adc4dd5c9ed301d92f61c8920",
+    "library-opening.8.json.gz": "eb752b1056decd32ef4ec3a747cac62b26af4428eb39b044f0ba21d0ecbabc2b",
+    "library-opening.9.json.gz": "778799cef6c76975c6aa9666f3385c83d253098d896d92c085e6b60cb3b93dc6"
+  }
+}

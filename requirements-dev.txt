@@ -1,0 +1,15 @@
+pyinstaller==6.22.3
+pillow==12.3.0
+pywin32==312
+winrt-runtime==3.2.1
+winrt-Windows.Foundation==3.2.1
+winrt-Windows.Foundation.Collections==3.2.1
+winrt-Windows.Globalization==3.2.1
+winrt-Windows.Storage==3.2.1
+winrt-Windows.Storage.Streams==3.2.1
+winrt-Windows.Graphics.Imaging==3.2.1
+winrt-Windows.Media.Ocr==3.2.1
+rapidocr==3.10.0
+onnxruntime==1.31.0
+# QA speaker-output recording; not used by the coaching runtime.
+soundcard==0.4.6

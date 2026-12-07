@@ -1,0 +1,41 @@
+SHEPHERD-CONTENT - edit what goes into Shepherd
+===============================================
+
+Everything in this folder is copied into the Shepherd folder that the
+installer and zip contain, in the same layout. Shepherd.exe and its program
+files are added by the build. (This HOW-TO.txt is not copied.)
+
+  config\default.json        default settings: name shown, author, Ko-fi link,
+                             voice on/off, hotkeys, intro on/off
+  config\personal-notes.json your spoken coaching notes
+  build_orders\              build orders (.md); add, edit or delete freely
+  data\                      opening data from pro replays and public stats
+  README.txt                 the guide your players see
+  media\                     YOUR OWN intro sound and picture to ship with
+                             Shepherd: intro.wav (or .mp3/.mp4) and
+                             portrait.png (or .jpg). Every player gets them.
+                             A player can still override them.
+  assets\                    extra images/icons (the Shepherd icon is added
+                             by the build)
+
+To rebuild after changes:
+  double-click "Build Shepherd Installer.cmd" in the Zero Hour Trainer folder.
+  It takes 3-5 minutes and won't run while Zero Hour is open. The results are:
+    dist-shepherd\Shepherd-Setup-1.0.0.exe   the installer
+    dist-shepherd\Shepherd-<date>.zip        the same thing as a zip
+  Don't edit dist-shepherd\Shepherd itself: every rebuild replaces it.
+
+The build stops with a message if it finds personal settings (user.json,
+reports, logs), or an intro.wav / portrait.png at the top of this folder
+(use media\ for those), because those are your personal copies. Each player's own copy of C&C supplies the intro.
+
+Intro sound / picture on an installed copy: players (and you) put intro.wav
+(or .mp3/.mp4) and portrait.png (or .jpg) in the top install folder, next to
+Shepherd.exe, not in a subfolder:
+    %LOCALAPPDATA%\Programs\Shepherd
+Order Shepherd uses: a file next to Shepherd.exe, then media\, then the clip
+from the player's own C&C Remastered, then the plain Shepherd splash.
+
+If you change data\openings.json, the first launch after installing takes
+about 30-40 seconds longer (the build normally pre-indexes it; it re-indexes
+on the next build automatically).

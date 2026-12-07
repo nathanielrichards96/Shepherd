@@ -1,0 +1,27 @@
+{
+  "app_name": "Shepherd",
+  "author": "MiDiaN",
+  "support_url": "https://ko-fi.com/midianzh",
+  "speech_output": true,
+  "microphone_enabled": false,
+  "wake_phrase": "Shepherd",
+  "volume": 60,
+  "microphone_device": -1,
+  "overlay_opacity": 0.88,
+  "overlay_geometry": "420x245+40+40",
+  "hotkeys": {
+    "start": "F6",
+    "done": "F7",
+    "stuck": "F8",
+    "pause": "F9",
+    "ptt": "F10",
+    "resync": "F11"
+  },
+  "auto_detection": true,
+  "detection_player_name": "",
+  "lead_seconds": 3,
+  "speech_rate": 0,
+  "speak_my_notes": false,
+  "intro_enabled": true,
+  "intro_clip": ""
+}
