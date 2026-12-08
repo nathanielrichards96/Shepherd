@@ -3,13 +3,13 @@ import hashlib,json,logging,time,uuid
 from pathlib import Path
 
 class PublicEvidence:
-    LIMITS={'queue':1,'loading':3,'opening':2,'result':1,'setup':1}
+    LIMITS={'queue':1,'matchfound':1,'loading':3,'opening':2,'result':1,'setup':1}
     def __init__(self,folder):
         self.folder=Path(folder) if folder else None
         self.episode=uuid.uuid4().hex[:12];self.counts={};self.last_kind=None;self.last_at={};self.entries=[]
     def record(self,kind,frame,recognised,trace,player_name,elapsed):
         if not self.folder or kind not in self.LIMITS:return None
-        if kind=='queue' and self.last_kind not in (None,'queue'):
+        if kind=='queue' and self.last_kind not in (None,'queue','matchfound'):
             self.episode=uuid.uuid4().hex[:12];self.counts={};self.last_at={};self.entries=[]
         self.last_kind=kind;now=time.monotonic()
         if self.counts.get(kind,0)>=self.LIMITS[kind] or now-self.last_at.get(kind,-100)<1:return None

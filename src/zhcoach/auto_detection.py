@@ -23,17 +23,45 @@ STATUS_LABELS={'WAITING_FOR_GAME':'GAME NOT FOUND','GAME_DETECTED':'WAITING FOR 
                'MATCH_ENDED':'MATCH ENDED','DETECTION_FAILED':'DETECTION FAILED'}
 
 
+def map_key(name):
+    """Map identity tolerant of recorded Windows OCR misreads of the version
+    suffix and Roman numerals (8 Dec: "Canyon Frost ZH vl", "Sakura Forest 11 ZH VI")."""
+    name=map_identity(re.sub(r'\s*\(\d+\)$','',name))
+    name=re.sub(r'\s+(?:zh\s+)?v[\dil|]{1,2}$','',name).strip()
+    name=re.sub(r'\s+zh$','',name).strip()
+    # A standalone "11"/"ll"/"Il" token after a word is OCR for the numeral II.
+    return ' '.join('iii' if t in ('111','lll','iii','1ll','l11') else 'ii' if t in ('11','ll','il','li','1l','l1') else t
+                    for t in name.split())
+
+
 def public_map(lines,maps):
-    identities={map_identity(m):m for m in reversed(maps) if m!=UNKNOWN}
+    identities={map_key(m):m for m in reversed(maps) if m!=UNKNOWN}
     found=set()
     for line in lines:
         text=re.split(r',\s*by\b',line['text'],maxsplit=1,flags=re.I)[0].rstrip(' ,')
-        text=re.sub(r'\s*\(\d+\)$','',text)
-        name=map_identity(text)
-        # Windows OCR reads the installed client's v1 suffix as VI.
-        name=re.sub(r'\s+(?:zh\s+)?vi$', '',name).strip()
+        name=map_key(text)
         if name in identities:found.add(name)
     return identities[next(iter(found))] if len(found)==1 else UNKNOWN
+
+
+# Generals Online 2026.12.2 writes the chosen map into the QuickMatch Progress
+# log before the lobby and loading screen (recorded 8 Dec 22:28):
+# "Match found on [RANK] Snowy Drought ZH v5 (2), creating the lobby."
+MATCH_FOUND_CUES=('match found on',)
+MATCH_FOUND_LINE=re.compile(r'match\s+found\s+on\s+(.+?)\s*(?:\(\d+\))?\s*(?:,.*)?$',re.I)
+
+
+def match_found_map(lines,maps):
+    """The known map named on the newest QuickMatch Progress "Match found on" line, else
+    Unknown. A line followed by a fresh queue/search line belongs to an older match."""
+    found=sorted((l for l in lines if 'match found on' in normalise(l['text'])),key=lambda l:l['y'])
+    if not found:return UNKNOWN
+    newest=found[-1]
+    later=[l for l in lines if l['y']>newest['y'] and abs(l['x']-newest['x'])<60
+           and any(w in normalise(l['text']) for w in ('joined the queue','searching for players','match found'))]
+    if later:return UNKNOWN
+    match=MATCH_FOUND_LINE.search(newest['text'].strip().rstrip('.'))
+    return public_map([{**newest,'text':match.group(1)}],maps) if match else UNKNOWN
 
 
 def public_player_name(text):
@@ -96,6 +124,10 @@ def is_quickmatch_menu(lines):
     labels={normalise(line['text']) for line in lines}
     idle=all(label in labels for label in ('quickmatch','start matchmaking','setup','back'))
     searching='quickmatch' in labels and 'quickmatch progress' in labels and len(labels & {'max ping allowed','max disconnects allowed','allowable maps'})>=2
+    # Generals Online 2026.12.2 (8 Dec capture): the searching page shows
+    # CANCEL MATCHMAKING / WIDEN SEARCH instead of the old ping/disconnect labels.
+    searching=searching or ('quickmatch' in labels and 'quickmatch progress' in labels
+                            and 'cancel matchmaking' in labels and 'setup' in labels)
     return idle or searching
 
 
@@ -232,12 +264,18 @@ class DetectionState:
         self.reset_clock=None;self.reset_clock_at=None
         self.transition_fields=None;self.transition_hits=0;self.transition_updated=0
         self.observer=False
+        self.queue_map=UNKNOWN;self.queue_map_at=None
+    def fresh_queue_map(self):
+        # The countdown box precedes loading by seconds; never carry it into a later match.
+        if self.queue_map!=UNKNOWN and self.queue_map_at is not None and time.monotonic()-self.queue_map_at<=60:
+            return self.queue_map
+        return UNKNOWN
     def game_closed(self):
         had_session=bool(self.active or self.prepared or self.last_fields)
         self.__init__(allow_map_reference=self.allow_map_reference)
         return {'state':'Idle','phase':'WAITING_FOR_GAME','end':had_session,
                 'reason':'Game window closed; previous loading, setup and clock cleared.'}
-    def observe(self, fields=None, elapsed=None, ended=False,setup=None,menu=False,gameplay_map=UNKNOWN,observer=False):
+    def observe(self, fields=None, elapsed=None, ended=False,setup=None,menu=False,gameplay_map=UNKNOWN,observer=False,queue_map=UNKNOWN):
         result={'state':self.state}
         # Sticky until a menu/setup/loading screen or the game closing resets the model.
         if observer and not self.active:self.observer=True
@@ -246,8 +284,14 @@ class DetectionState:
                     'reason':'Replay or observer view; coaching stays quiet.'}
         if menu:
             had_session=bool(self.active or self.prepared or self.last_fields)
+            kept=self.fresh_queue_map();kept_at=self.queue_map_at
             self.__init__(allow_map_reference=self.allow_map_reference)
             self.state='Searching for match'
+            if queue_map!=UNKNOWN:
+                self.queue_map=queue_map;self.queue_map_at=time.monotonic()
+                return {'state':self.state,'end':had_session,'queue_map':queue_map,
+                        'reason':'Quick Match found; map read from the countdown box.'}
+            if kept!=UNKNOWN:self.queue_map=kept;self.queue_map_at=kept_at
             return {'state':self.state,'end':had_session,
                     'reason':'Public pre-match menu; waiting for a new loading screen.'}
         if setup:
@@ -264,6 +308,9 @@ class DetectionState:
                           and all(fields[k]==self.prepared[k] for k in ('own','enemy')))
         if corroborated and fields['map']==UNKNOWN:
             fields={**fields,'map':self.prepared['map'],'reason':'Public loading army rows; map retained from matching public setup.'}
+        if fields and fields['map']==UNKNOWN and all(fields[k]!=UNKNOWN for k in ('own','enemy')) and self.fresh_queue_map()!=UNKNOWN:
+            fields={**fields,'map':self.queue_map,'confidence':.8,
+                    'reason':'Public loading army rows; map from the Quick Match countdown box.'}
         if ended and self.active:
             self.__init__(allow_map_reference=self.allow_map_reference);self.state='Match ended'
             result={'state':self.state,'end':True}
@@ -397,7 +444,7 @@ class GameWatcher:
                              'reason':'Public screen recognition unavailable: '+str(error)})
             return
         local_ocr=None
-        last_log_key=None;last_diagnostic=0;clock_misses=0;absent=0;last_window=None;last_loading_retry=0;window_found=None;last_full_capture=0
+        last_log_key=None;last_diagnostic=0;clock_misses=0;absent=0;last_window=None;last_loading_retry=0;window_found=None;last_full_capture=0;last_queue_map=UNKNOWN
         while not self.stop.wait(.25):
             try:
                 hwnd=self.find_window()
@@ -463,7 +510,7 @@ class GameWatcher:
                 trace={'trace_id':self.trace_id,'capture_id':self.capture_number}
                 clock_image=frame.crop((int(width*.80),0,width,int(height*.07))) if full_ocr else frame
                 elapsed=clock_seconds(ocr.read(clock_image.resize((clock_image.width*2,clock_image.height*2)))['text'])
-                fields=None;ended=False;setup=None;menu=False;gameplay_map=UNKNOWN;observer=False
+                fields=None;ended=False;setup=None;menu=False;gameplay_map=UNKNOWN;observer=False;queue_map=UNKNOWN
                 if full_ocr:
                     last_full_capture=started
                     if not self.model.active and started-self.skirmish_name_checked>=5:
@@ -485,6 +532,13 @@ class GameWatcher:
                             fields=corrected
                             logger.info('public_loading_rows_retry own=%s enemy=%s map=%s',fields['own'],fields['enemy'],fields['map'])
                     gameplay_map=public_map(recognised['lines'],self.maps) if not fields and not setup else UNKNOWN
+                    # Never during coaching: in-game chat could carry the same words.
+                    if not fields and not setup and not self.model.active and not self.coaching_active:
+                        queue_map=match_found_map(recognised['lines'],self.maps)
+                        # The box may cover enough of the Quick Match page to hide its labels.
+                        if queue_map!=UNKNOWN:menu=True;gameplay_map=UNKNOWN
+                        elif any(c in normalise(l['text']) for l in recognised['lines'] for c in MATCH_FOUND_CUES):
+                            menu=True
                     ended=any(normalise(line['text']) in ('victory','you are victorious','you have been defeated') for line in recognised['lines'])
                     observer=is_observer_view(recognised['lines'])
                 if elapsed is None and not fields and not setup and not menu:
@@ -496,12 +550,16 @@ class GameWatcher:
                             record('numeric_clock_unavailable',trace,reason=str(error))
                 clock_misses=clock_misses+1 if elapsed is None else 0
                 if full_ocr:
-                    kind=('queue' if menu else 'setup' if setup else 'result' if ended else
+                    kind=('matchfound' if queue_map!=UNKNOWN or (menu and any(c in normalise(l['text']) for l in recognised['lines'] for c in MATCH_FOUND_CUES)) else
+                          'queue' if menu else 'setup' if setup else 'result' if ended else
                           'loading' if loading_table_header(recognised['lines']) else
                           'opening' if elapsed is not None and 0<=elapsed<=3 else None)
                     try:self.evidence.record(kind,frame,recognised,trace,self.player_name,elapsed)
                     except (OSError,ValueError):logger.exception('public_capture_failed_detection_continues')
-                result=self.model.observe(fields,elapsed,ended,setup,menu,gameplay_map,observer)
+                result=self.model.observe(fields,elapsed,ended,setup,menu,gameplay_map,observer,queue_map)
+                if queue_map!=last_queue_map:
+                    if queue_map!=UNKNOWN:logger.info('quickmatch_match_found_map map=%s',queue_map)
+                    last_queue_map=queue_map
                 result['phase']=PHASES[result['state']]
                 if menu or setup or ended:self.latest_clock=None
                 elif elapsed is not None and result['state']!='Detection failed':self.latest_clock=(elapsed,captured)

@@ -69,6 +69,8 @@ def stage():
     (REPO / 'config/default.json').write_text(json.dumps(dict(SHIPPED_CONFIG, speak_my_notes=False), indent=2), encoding='utf-8')
     (REPO / '.gitignore').write_text(GITIGNORE, encoding='utf-8')
     shutil.copy2(ROOT / 'tools/github-README.md', REPO / 'README.md')
+    if (ROOT / 'tools/github-CHANGELOG.md').is_file():
+        shutil.copy2(ROOT / 'tools/github-CHANGELOG.md', REPO / 'CHANGELOG.md')
     (REPO / 'Shepherd-Content/media').mkdir(parents=True)
     (REPO / 'Shepherd-Content/media/README.txt').write_text(MEDIA_README, encoding='utf-8')
     leaks = []
