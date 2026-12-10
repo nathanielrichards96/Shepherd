@@ -11,7 +11,7 @@ from pathlib import Path
 
 APP = 'Shepherd'
 PUBLISHER = 'MiDiaN'
-VERSION = '1.0.0'
+VERSION = '1.0.1'
 UNINSTALLER = 'Uninstall Shepherd.exe'
 MANIFEST = 'install-manifest.txt'
 REG_KEY = r'Software\Microsoft\Windows\CurrentVersion\Uninstall\Shepherd'

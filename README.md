@@ -14,7 +14,7 @@ If Shepherd helps your games, you can support MiDiaN at **[ko-fi.com/midianzh](h
 
 ## Install (testers)
 
-1. Open **[Releases](../../releases)** and download `Shepherd-Setup-1.0.0.exe` under **Assets**.
+1. Open **[Releases](../../releases)** and download `Shepherd-Setup-1.0.1.exe` under **Assets**.
 2. Run it. Windows may say "Windows protected your PC" because the installer is not
    signed. Click **More info**, then **Run anyway**.
 3. Click through setup. No admin rights are needed. On the C&C Remastered step it

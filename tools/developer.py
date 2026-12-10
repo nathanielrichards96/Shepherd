@@ -29,7 +29,7 @@ def main():
         subprocess.run([sys.executable,'-m','PyInstaller','--noconfirm','--clean','--windowed','--onedir',
                         '--name','Zero Hour Coach','--paths','src','--collect-all','winrt',
                         '--collect-all','rapidocr','--collect-all','onnxruntime',
-                        '--hidden-import','win32com.client','--hidden-import','pythoncom','src/main.py'],cwd=ROOT,check=True)
+                        '--hidden-import','win32com.client','--hidden-import','pythoncom','--hidden-import','win32timezone','src/main.py'],cwd=ROOT,check=True)
         target=ROOT/'dist/Zero Hour Coach'
         for name in ('config','build_orders','docs','data'):shutil.copytree(ROOT/name,target/name,dirs_exist_ok=True)
         shutil.copy2(ROOT/'README.md',target/'README.md')

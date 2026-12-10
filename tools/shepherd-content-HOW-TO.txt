@@ -21,7 +21,7 @@ files are added by the build. (This HOW-TO.txt is not copied.)
 To rebuild after changes:
   double-click "Build Shepherd Installer.cmd" in the Zero Hour Trainer folder.
   It takes 3-5 minutes and won't run while Zero Hour is open. The results are:
-    dist-shepherd\Shepherd-Setup-1.0.0.exe   the installer
+    dist-shepherd\Shepherd-Setup-1.0.1.exe   the installer
     dist-shepherd\Shepherd-<date>.zip        the same thing as a zip
   Don't edit dist-shepherd\Shepherd itself: every rebuild replaces it.
 

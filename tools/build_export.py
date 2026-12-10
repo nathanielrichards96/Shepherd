@@ -15,10 +15,10 @@ from zhcoach.safety import DevelopmentGate
 
 NAME = 'Shepherd'
 AUTHOR = 'MiDiaN'
-VERSION = '1.0.0'
-VERSION_INFO = '''VSVersionInfo(ffi=FixedFileInfo(filevers=(1,0,0,0), prodvers=(1,0,0,0)), kids=[StringFileInfo([StringTable('040904B0', [
+VERSION = '1.0.1'
+VERSION_INFO = '''VSVersionInfo(ffi=FixedFileInfo(filevers=(1,0,1,0), prodvers=(1,0,1,0)), kids=[StringFileInfo([StringTable('040904B0', [
   StringStruct('CompanyName', 'MiDiaN'), StringStruct('FileDescription', 'Shepherd - Zero Hour build-order coach'),
-  StringStruct('FileVersion', '1.0.0'), StringStruct('ProductName', 'Shepherd'), StringStruct('ProductVersion', '1.0.0'),
+  StringStruct('FileVersion', '1.0.1'), StringStruct('ProductName', 'Shepherd'), StringStruct('ProductVersion', '1.0.1'),
   StringStruct('LegalCopyright', 'MiDiaN')])]), VarFileInfo([VarStruct('Translation', [1033, 1200])])])'''
 CONTENT = ROOT / 'Shepherd-Content'
 STAGE, WORK, DIST = ROOT / 'build/shepherd-stage', ROOT / 'build/shepherd-work', ROOT / 'dist-shepherd'
@@ -100,14 +100,16 @@ def package(with_notes=False):
                     '--distpath', str(DIST), '--workpath', str(WORK), '--specpath', str(STAGE),
                     '--paths', str(STAGE / 'src'),
                     '--collect-all', 'winrt', '--collect-all', 'rapidocr', '--collect-all', 'onnxruntime',
-                    '--hidden-import', 'win32com.client', '--hidden-import', 'pythoncom',
+                    '--hidden-import', 'win32com.client', '--hidden-import', 'pythoncom', '--hidden-import', 'win32timezone',
                     str(STAGE / 'src/main.py')], cwd=STAGE, check=True)
     target = DIST / NAME
     if not (CONTENT / 'config/default.json').is_file():   # A fresh clone has only media\.
         init_content(with_notes)
     # Everything the player gets besides the program comes from Shepherd-Content/, edited by hand.
-    shutil.copytree(CONTENT, target, dirs_exist_ok=True, ignore=shutil.ignore_patterns('HOW-TO.txt', '*.tmp', 'desktop.ini'))    (target / 'assets').mkdir(exist_ok=True)
-    shutil.copy2(STAGE / 'shepherd.ico', target / 'assets/shepherd.ico')    # Prebuild the catalogue cache with the packaged exe itself (its rules digest is the frozen code),
+    shutil.copytree(CONTENT, target, dirs_exist_ok=True, ignore=shutil.ignore_patterns('HOW-TO.txt', '*.tmp', 'desktop.ini'))
+    (target / 'assets').mkdir(exist_ok=True)
+    shutil.copy2(STAGE / 'shepherd.ico', target / 'assets/shepherd.ico')
+    # Prebuild the catalogue cache with the packaged exe itself (its rules digest is the frozen code),
     # so the friend's first launch takes seconds, not ~35 s. Keep only the cache file.
     subprocess.run([str(target / f'{NAME}.exe'), '--warm-cache'], cwd=target, check=True, timeout=600)
     cache = target / 'reports/cache/openings-v1.cache'
